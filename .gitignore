@@ -1,0 +1,32 @@
+# Compiled C binaries and object files
+backend-c/*.exe
+backend-c/*.o
+backend-c/state.txt
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local log files and scratch directories
+*.log
+scratch/
+.system_generated/
